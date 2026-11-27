@@ -8,10 +8,30 @@ const CONFIG = {
   backendEndpoint: ''
 };
 /* ===== CONTENT (edit image paths / text here) ===== */
-const COURSES = ['GNM','ANM','DHA','DPA'].map(c => ({
-  code: c, img: c === 'GNM' ? 'assets/images/gnm.jpg' : c === 'ANM' ? 'assets/images/anm.jfif' : c === 'DHA' ? 'assets/images/dha.jpg' : `assets/images/course-${c.toLowerCase()}.jpg`,
-  desc: 'Contact our admissions team for course information.'
-}));
+
+const COURSES = [
+  {
+    code: 'GNM',
+    img: 'assets/images/gnm.jpg',
+    desc: 'Learn about the General Nursing and Midwifery programme, subject to confirmation of the official course title and programme details.'
+  },
+  {
+    code: 'ANM',
+    img: 'assets/images/anm.jfif',
+    desc: 'Explore the ANM programme and contact NIMS Academy for verified course information.'
+  },
+  {
+    code: 'DHA',
+    img: 'assets/images/dha.jpg',
+    desc: 'Discover the DHA programme, its official course details and admission requirements.'
+  },
+  {
+    code: 'DPA',
+    img: 'assets/images/course-dpa.jpg',
+    desc: 'Learn about the DPA programme and request the latest information from the admissions office.'
+  }
+];
+
 const WHY = [
   ['<path d="m2.5 8.5 9.5-4.5 9.5 4.5-9.5 4.5-9.5-4.5Z"/><path d="M6.5 10.5v5c3.3 2.3 7.7 2.3 11 0v-5M21.5 9v5"/>','Quality academic training'],
   ['<path d="M6 3v5a4 4 0 0 0 8 0V3M6 3v2m8-2v2m0 3h2a4 4 0 0 1 4 4v1"/><circle cx="20" cy="16" r="2"/><path d="M10 12v3a4 4 0 0 0 8 0v-1"/>','Practical learning opportunities'],
